@@ -10,15 +10,14 @@ A short, beginner-friendly DIY perfume recipe for one small 10 ml bottle: an ori
 
 ## Recipe
 
-> Golden Orchard - inspired by J'adore, original blend (10 ml bottle)
-> All amounts in drops of fragrance oil:
-> Base: musk 6, vanilla 4, cedar 3, blackberry 2.
-> Heart: jasmine 6, lily-of-the-valley 4, tuberose 3, freesia 3, rose 3, orchid 2, plum 2, violet 2.
-> Top: pear 5, melon 4, magnolia 3, peach 3, mandarin 3, bergamot 2.
-> Pour 7 ml perfumer's alcohol (or plain vodka) into a clean glass vial. Add base drops first and swirl, then heart drops and swirl, then top drops last so the bright fruit stays fresh. Cap, shake gently 10 seconds, and label with the date.
-> Macerate 14 days in a cool, dark cupboard, shaking once daily; the scent will soften and blend.
-> Safety: patch-test 1 drop on your inner elbow and wait 24 hours; do not use if itching or redness occurs. External use only.
-> Beginner tip: use one disposable pipette per oil to keep notes clean.
+> Golden Orchard - inspired by J'adore, original blend (10 ml)
+> Use skin-safe fragrance oils, amounts in drops:
+> Base: musk 4, vanilla 3, cedar 2, blackberry 1.
+> Heart: jasmine 5, lily-of-the-valley 3, tuberose 2, freesia 2, rose 2, orchid 1, plum 1, violet 1.
+> Top: pear 4, melon 3, magnolia 2, peach 2, mandarin 2, bergamot 2.
+> Pour 8 ml perfumer's alcohol into a clean glass vial. Add base drops and swirl 10 seconds, then heart drops and swirl, then top drops last to keep the fruit bright. Cap, shake gently, and label with the date; use one pipette per oil.
+> Macerate 14 days cool and dark, shaking daily, then rest 2 days before first spray. Too strong? Add 1 ml alcohol and rest 2 more days.
+> Safety: patch-test 1 drop on inner elbow, wait 24 hours, skip if red or itchy. External use only; keep from eyes and flames.
 
 ## Run
 
